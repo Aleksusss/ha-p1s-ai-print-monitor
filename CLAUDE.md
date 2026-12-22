@@ -9,7 +9,7 @@ Home Assistant package and docs for camera-based print failure detection on a Ba
 ## Git
 
 - Commit with the repo-local identity (`git config --local user.name` / `user.email`, a GitHub noreply address). Never use a personal e-mail address.
-- Ask the owner before every `git push` and before creating a release or tag.
+- The owner runs every `git push` to GitHub: give them the command, never push yourself. Ask before creating a release or tag.
 - Never commit secrets, tokens, IP addresses or printer serials. Placeholders stay as they are: `p1s_yourserial`, `HA_HOST`, `ML_HOST`, `notify.mobile_app_your_phone`.
 - Images in `docs/images/` must not show serials, IP addresses or other personal data.
 
